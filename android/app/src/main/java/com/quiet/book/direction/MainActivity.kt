@@ -1,4 +1,4 @@
-package com.quietbookdirection
+package com.quiet.book.direction
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

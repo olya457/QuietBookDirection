@@ -1,4 +1,4 @@
-package com.quietbookdirection
+package com.quiet.book.direction
 
 import android.app.Application
 import com.facebook.react.PackageList
