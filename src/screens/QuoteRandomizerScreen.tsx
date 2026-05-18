@@ -68,7 +68,7 @@ const styles = StyleSheet.create({
   introText: { color: '#e8d5c0', fontSize: isSmall ? 24 : 28, fontFamily: 'Georgia', fontWeight: '700', fontStyle: 'italic', textAlign: 'center', lineHeight: isSmall ? 32 : 36 },
   quoteContent: { flex: 1, alignItems: 'center', padding: 20, paddingTop: isSmall ? 16 : 24 },
   quoteCard: { backgroundColor: 'rgba(30,15,5,0.7)', borderRadius: 12, padding: isSmall ? 18 : 24, borderWidth: 1, borderColor: 'rgba(200,170,130,0.3)', width: '100%' },
-  quoteText: { color: '#e8d5c0', fontSize: isSmall ? 14 : 15, lineHeight: isSmall ? 22 : 24, textAlign: 'center', fontFamily: 'Georgia' },
+  quoteText: { color: '#e9e4deff', fontSize: isSmall ? 14 : 15, lineHeight: isSmall ? 22 : 24, textAlign: 'center', fontFamily: 'Georgia' },
   btn: { marginTop: 14, minWidth: 200 },
   bottomBook: { width: isSmall ? 140 : 180, height: isSmall ? 100 : 130, marginTop: isSmall ? 16 : 24 },
 });

@@ -3,6 +3,7 @@ import {
   View,
   Text,
   Image,
+  ImageBackground,
   TouchableOpacity,
   StyleSheet,
   Dimensions,
@@ -14,12 +15,12 @@ const { height: SCREEN_HEIGHT } = Dimensions.get('window');
 const isSmallScreen = SCREEN_HEIGHT < 700;
 
 const Colors = {
-  bgDark: '#1a0a00',
-  buttonOrange: '#c4713a',
-  textMuted: '#a08870',
-  textLight: '#f0e0d0',
-  textParchment: '#e8d5c0',
-  dotInactive: '#5a4030',
+  bgDark: '#845410ff',
+  buttonOrange: '#704a10ff',
+  textMuted: '#f0ebe6ff',
+  textLight: '#f1ebe5ff',
+  textParchment: '#efece9ff',
+  dotInactive: '#251104ff',
 };
 
 const slides = [
@@ -122,7 +123,11 @@ export default function OnboardingScreen({ onComplete }: Props) {
   const slide = slides[currentIndex];
 
   return (
-    <View style={styles.container}>
+    <ImageBackground
+      source={require('../assets/images/onboarding.png')}
+      style={styles.container}
+      resizeMode="cover"
+    >
       <View style={styles.content}>
         <Animated.View style={{ opacity: fadeImage, transform: [{ translateY: slideImage }] }}>
           <Image
@@ -167,7 +172,7 @@ export default function OnboardingScreen({ onComplete }: Props) {
           </View>
         </Animated.View>
       </View>
-    </View>
+    </ImageBackground>
   );
 }
 
